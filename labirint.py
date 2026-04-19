@@ -1,5 +1,5 @@
 from pygame import *
-
+#EP EP BURIK
 #parent class for other sprites
 class GameSprite(sprite.Sprite):
     #class constructor
